@@ -1,0 +1,13 @@
+{
+  "$schema": "https://wails.io/schemas/config.v2.json",
+  "name": "temp-overlay",
+  "outputfilename": "temp-overlay",
+  "frontend:install": "npm install",
+  "frontend:build": "npm run build",
+  "frontend:dev:watcher": "npm run dev",
+  "frontend:dev:serverUrl": "auto",
+  "author": {
+    "name": "twonumberfortyfives",
+    "email": "sma4no.7@gmail.com"
+  }
+}
